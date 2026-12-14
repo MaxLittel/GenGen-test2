@@ -5,6 +5,6 @@
 
   # MaxLittel's Website
 
-  Visit **[website URL](#)** 🚀
+  Visit **[maxlittel.github.io/GenGen-test2](https://maxlittel.github.io/GenGen-test2)** 🚀
 
   _Built with [Lab Website Template](https://greene-lab.gitbook.io/lab-website-template-docs)_
